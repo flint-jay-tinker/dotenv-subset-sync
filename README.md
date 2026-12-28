@@ -1,0 +1,1 @@
+TypeScript tool fetching an HTTP URL of font subset manifest keys to sync .env.example files, emitting capped plain text lines of missing variables.
